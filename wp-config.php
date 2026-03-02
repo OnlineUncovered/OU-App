@@ -81,6 +81,9 @@ $table_prefix = 'sttt_';
  * @link https://wordpress.org/support/article/debugging-in-wordpress/
  */
 define( 'WP_DEBUG', true );
+define( 'WP_DEBUG_DISPLAY', false );
+define( 'WP_DEBUG_LOG', true );
+@ini_set( 'display_errors', 0 );
 
 define( 'ALLOW_UNFILTERED_UPLOADS', true );
 
