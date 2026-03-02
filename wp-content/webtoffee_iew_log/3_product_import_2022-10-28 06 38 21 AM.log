@@ -1,0 +1,19 @@
+10-28-2022 @ 07:38:21 - ---[ New import started at 2022-10-28 06:38:21 ] PHP Memory: 1 GB, WP Memory: 40 MB
+10-28-2022 @ 07:38:21 - Preparing for import.
+10-28-2022 @ 07:38:21 - Row :1 - Parsing item.
+10-28-2022 @ 07:38:21 - Row :1 - Parsing failed. Reason: Basic version does not support import of variable products.
+10-28-2022 @ 07:38:21 - Row :2 - Parsing item.
+10-28-2022 @ 07:38:21 - Importing as new product ID:86
+10-28-2022 @ 07:38:21 - Row :2 - Processing item.
+10-28-2022 @ 07:38:21 - Found simple product object. ID:86
+10-28-2022 @ 07:38:21 - Setting Featured Image. URL:https://thewolfman.co.uk/products/home_product_hunting_mobile.png
+10-28-2022 @ 07:38:22 - Attachment ID:87
+10-28-2022 @ 07:38:22 - Row :2 - Product imported successfully.
+10-28-2022 @ 07:38:22 - Row :3 - Parsing item.
+10-28-2022 @ 07:38:22 - Importing as new product ID:88
+10-28-2022 @ 07:38:22 - Row :3 - Processing item.
+10-28-2022 @ 07:38:22 - Found simple product object. ID:88
+10-28-2022 @ 07:38:22 - Setting Featured Image. URL:https://thewolfman.co.uk/products/home_product_hunting_mobile.png
+10-28-2022 @ 07:38:22 - Attachment ID:87
+10-28-2022 @ 07:38:22 - Row :3 - Product imported successfully.
+10-28-2022 @ 07:38:22 - ---[ Import ended at 2022-10-28 06:38:22]---

@@ -1,0 +1,9 @@
+### 1.1 | 2020-05-06
+- Fixed an issue where Euro users cannot submit payments successfully.
+- Fixed Smart Payment Buttons not working with authorize intent orders.
+- Fixed an issue where the PayPal field contains an unclosed span tag in certain PayPal field and form layout configurations.
+- Fixed an issue where newly registered PayPal accounts cannot see their accounts are connected and their status.
+
+
+### 1.0 | 2020-03-30
+- It's all new!

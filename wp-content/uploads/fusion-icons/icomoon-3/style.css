@@ -1,0 +1,56 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?l5kdnp');
+  src:  url('fonts/icomoon.eot?l5kdnp#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?l5kdnp') format('truetype'),
+    url('fonts/icomoon.woff?l5kdnp') format('woff'),
+    url('fonts/icomoon.svg?l5kdnp#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-Icon:before {
+  content: "\e908";
+}
+.icon-Arrow1:before {
+  content: "\e907";
+  color: #5c7060;
+}
+.icon-account:before {
+  content: "\e906";
+}
+.icon-cart:before {
+  content: "\e905";
+}
+.icon-Arrow:before {
+  content: "\e903";
+}
+.icon-customcalmmode:before {
+  content: "\e902";
+}
+.icon-blackcustomarrow:before {
+  content: "\e900";
+}
+.icon-whitecustomarrow:before {
+  content: "\e901";
+  color: #fff;
+}
+.icon-Union-6:before {
+  content: "\e904";
+}

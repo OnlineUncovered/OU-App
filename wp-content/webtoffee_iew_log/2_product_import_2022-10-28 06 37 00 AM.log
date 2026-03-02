@@ -1,0 +1,9 @@
+10-28-2022 @ 07:37:00 - ---[ New import started at 2022-10-28 06:37:00 ] PHP Memory: 1 GB, WP Memory: 40 MB
+10-28-2022 @ 07:37:00 - Preparing for import.
+10-28-2022 @ 07:37:00 - Row :1 - Parsing item.
+10-28-2022 @ 07:37:00 - Row :1 - Parsing failed. Reason: Basic version does not support import of variable products.
+10-28-2022 @ 07:37:00 - Row :2 - Parsing item.
+10-28-2022 @ 07:37:00 - Row :2 - Parsing failed. Reason: Content, title, and excerpt are empty.
+10-28-2022 @ 07:37:00 - Row :3 - Parsing item.
+10-28-2022 @ 07:37:00 - Row :3 - Parsing failed. Reason: Content, title, and excerpt are empty.
+10-28-2022 @ 07:37:00 - ---[ Import ended at 2022-10-28 06:37:00]---

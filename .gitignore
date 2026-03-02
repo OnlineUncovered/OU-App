@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs / temp
+*.log
+tmp/
+cache/
+
+# WordPress core (usually managed separately)
+wp-admin/
+wp-includes/
+
+# Config with secrets (ONLY ignore if wp-config.php contains DB creds here)
+wp-config.php
+
+# Uploads (choose based on your workflow)
+wp-content/uploads/
+
+# Backup plugins / caches (common)
+wp-content/cache/
+wp-content/backup*/
+wp-content/updraft/
+wp-content/ai1wm-backups/
